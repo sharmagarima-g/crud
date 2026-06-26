@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic List with Delete Feature</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container" id="mainContainer">
+        <div class="header">
+            <button class="add-btn" id="openModalBtn">+ ADD</button>
+        </div>
+        
+        <div class="list-wrapper">
+            <ul class="item-list" id="itemList">
+                <li class="list-item" data-info="Garima Sharma: Software Engineer, Joined 2025.">
+                    <span class="name-text">1. garima sharma</span>
+                    <button class="delete-btn">&times;</button>
+                </li>
+                <li class="list-item" data-info="Kopila: UI/UX Designer, Joined 2026.">
+                    <span class="name-text">2. kopila</span>
+                    <button class="delete-btn">&times;</button>
+                </li>
+                <li class="list-item" data-info="Shristi: Project Manager, Joined 2024.">
+                    <span class="name-text">3. shristi</span>
+                    <button class="delete-btn">&times;</button>
+                </li>
+                <li class="list-item" data-info="Sapana: QA Engineer, Joined 2025.">
+                    <span class="name-text">4. sapana</span>
+                    <button class="delete-btn">&times;</button>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-box">
+            <form id="popupForm">
+                <div class="form-grid">
+                    <input type="text" id="nameInput" placeholder="Enter Name (e.g., garima)" required>
+                    <input type="text"placeholder=" address" required>
+                    <input type="text" placeholder="phone no" required>
+                    <input type="number" placeholder=" age" required>
+                    <input type="date" placeholder=" date of birth" required>
+                   
+                </div>
+                <button type="submit" class="submit-btn">submmit</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="logic.js"></script>
+</body>
+</html>
